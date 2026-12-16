@@ -1,4 +1,6 @@
 # 10-BIT-CARRY-SELECT-ADDER
+## NAME : MOHAMMED HASAN M
+## REG NUM: 26019632
 ## AIM
 To design and implement a 10-bit Carry Select Adder (CSLA) using Verilog HDL and verify its functionality using Xilinx Vivado through simulation and synthesis.
 
@@ -117,6 +119,7 @@ Run Synthesis → Implementation
 Generate Bitstream (optional if running on FPGA)
 
 ## Output 
+<img width="587" height="326" alt="image" src="https://github.com/user-attachments/assets/f68a853e-74c9-4ec5-bc27-e0500417e152" />
 
 ## Result
 A 10-bit Carry Select Adder (CSLA) was successfully designed using Verilog and simulated in Vivado. The results verify correct sum and carry generation, demonstrating performance enhancement compared to simple ripple-carry adder.
